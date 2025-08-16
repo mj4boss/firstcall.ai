@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FirstCall AI — 24/7 AI Receptionists for Small Business</title>
+  <meta name="description" content="Never miss another call. AI receptionists that answer, qualify, and book appointments 24/7." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,0.08); }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100">
+  <!-- Header -->
+  <header class="sticky top-0 z-10 bg-slate-950/70 glass border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-semibold text-lg">
+        <span class="inline-block p-2 bg-indigo-500 rounded-xl"></span>
+        <span>FirstCall <span class="text-indigo-400">AI</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#features" class="hover:text-white">Features</a>
+        <a href="#how" class="hover:text-white">How it works</a>
+        <a href="#pricing" class="hover:text-white">Pricing</a>
+        <a href="#industries" class="hover:text-white">Industries</a>
+        <a href="#faq" class="hover:text-white">FAQ</a>
+      </nav>
+      <a href="#contact" class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-indigo-500 hover:bg-indigo-600 text-sm font-semibold shadow">Book a free demo</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-indigo-600/20 via-fuchsia-500/10 to-transparent"></div>
+    <div class="max-w-6xl mx-auto px-4 pt-16 pb-14 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+          Never miss another call.
+          <span class="block text-indigo-400">AI receptionists that book appointments 24/7.</span>
+        </h1>
+        <p class="mt-5 text-slate-300 text-lg">We answer, qualify, and schedule — so you close more deals while saving up to 60% vs. hiring.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="#contact" class="px-5 py-3 rounded-xl bg-indigo-500 hover:bg-indigo-600 font-semibold shadow">Start free demo</a>
+          <a href="#features" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 font-semibold">See features</a>
+        </div>
+        <div class="mt-6 text-sm text-slate-400">No long-term contracts · Cancel anytime · Human handoff included</div>
+      </div>
+      <div class="relative">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 shadow-xl">
+          <div class="text-xs uppercase tracking-wider text-slate-400">Live Demo</div>
+          <div class="mt-3 rounded-xl bg-black/40 border border-slate-800 p-5">
+            <p class="text-slate-300 text-sm">Call your dedicated demo number to experience our AI receptionist. It can answer questions, take messages, and book time on your calendar.</p>
+            <div class="mt-4 grid grid-cols-2 gap-3">
+              <div class="rounded-lg bg-slate-800/70 p-3">
+                <div class="text-xs text-slate-400">Demo number</div>
+                <div class="font-mono text-lg">(555) 000‑1234</div>
+              </div>
+              <div class="rounded-lg bg-slate-800/70 p-3">
+                <div class="text-xs text-slate-400">Availability</div>
+                <div class="font-semibold">24/7</div>
+              </div>
+            </div>
+            <ul class="mt-4 text-sm text-slate-300 list-disc list-inside">
+              <li>Understands callers and captures leads</li>
+              <li>Books appointments on your calendar</li>
+              <li>Transfers to a human when needed</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logos -->
+  <section class="py-8 border-y border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 text-center text-slate-400 text-sm">Built on trusted platforms: Twilio · OpenAI · LiveKit · Cal.com · Zapier</div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold">Everything your front desk needs</h2>
+      <p class="text-slate-300 mt-2">Answer, qualify, schedule, and follow‑up — automatically.</p>
+      <div class="grid md:grid-cols-3 gap-6 mt-8">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="font-semibold text-lg">24/7 answering</h3>
+          <p class="mt-2 text-slate-300">Always available. Greet callers, answer FAQs, and route by intent.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="font-semibold text-lg">Appointment booking</h3>
+          <p class="mt-2 text-slate-300">Live scheduling via Cal.com / Calendly with instant confirmations.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="font-semibold text-lg">Lead capture</h3>
+          <p class="mt-2 text-slate-300">Collect name, phone, email, and reason — auto‑sync to your CRM.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="font-semibold text-lg">Bilingual & natural</h3>
+          <p class="mt-2 text-slate-300">Human‑like voice, interruptions, and memory. Over 50 languages.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="font-semibold text-lg">Smart handoff</h3>
+          <p class="mt-2 text-slate-300">Escalate to a human line based on keywords, sentiment, or hours.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="font-semibold text-lg">Analytics</h3>
+          <p class="mt-2 text-slate-300">Call logs, transcripts, and outcomes — emailed daily or to Slack.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section id="how" class="py-16 border-y border-slate-800">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold">How it works</h2>
+      <div class="grid md:grid-cols-3 gap-6 mt-8">
+        <div class="rounded-2xl bg-slate-900/60 border border-slate-800 p-6">
+          <div class="text-sm text-indigo-400 font-semibold">01</div>
+          <h3 class="mt-1 font-semibold text-lg">Route your number</h3>
+          <p class="mt-2 text-slate-300">Forward calls to your AI receptionist or use a new Twilio number.</p>
+        </div>
+        <div class="rounded-2xl bg-slate-900/60 border border-slate-800 p-6">
+          <div class="text-sm text-indigo-400 font-semibold">02</div>
+          <h3 class="mt-1 font-semibold text-lg">Configure scripts</h3>
+          <p class="mt-2 text-slate-300">Upload FAQs, set call flows, and connect your calendar/CRM.</p>
+        </div>
+        <div class="rounded-2xl bg-slate-900/60 border border-slate-800 p-6">
+          <div class="text-sm text-indigo-400 font-semibold">03</div>
+          <h3 class="mt-1 font-semibold text-lg">Go live & track</h3>
+          <p class="mt-2 text-slate-300">Launch in days, then optimize with transcripts and conversion data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold">Simple pricing</h2>
+      <p class="text-slate-300 mt-2">Monthly plans with clear minutes and features. No hidden fees.</p>
+      <div class="grid md:grid-cols-3 gap-6 mt-8">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <div class="text-sm text-slate-400">Starter</div>
+          <div class="mt-2 text-4xl font-bold">$199<span class="text-base font-medium text-slate-400">/mo</span></div>
+          <ul class="mt-4 space-y-2 text-slate-300 text-sm">
+            <li>Up to 100 minutes</li>
+            <li>1 phone number</li>
+            <li>Lead capture + email summaries</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-block w-full text-center px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 font-semibold">Get started</a>
+        </div>
+        <div class="rounded-2xl border-2 border-indigo-500 bg-slate-900 p-6 shadow-2xl">
+          <div class="text-sm text-indigo-300">Growth · Most Popular</div>
+          <div class="mt-2 text-4xl font-bold">$399<span class="text-base font-medium text-slate-400">/mo</span></div>
+          <ul class="mt-4 space-y-2 text-slate-300 text-sm">
+            <li>Up to 300 minutes</li>
+            <li>Calendar booking + CRM sync</li>
+            <li>Human handoff</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-block w-full text-center px-4 py-2 rounded-xl bg-indigo-500 hover:bg-indigo-600 font-semibold">Start free demo</a>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <div class="text-sm text-slate-400">Pro</div>
+          <div class="mt-2 text-4xl font-bold">$599<span class="text-base font-medium text-slate-400">/mo</span></div>
+          <ul class="mt-4 space-y-2 text-slate-300 text-sm">
+            <li>1000 minutes</li>
+            <li>Multi-location routing</li>
+            <li>Slack/Email daily reports</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-block w-full text-center px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 font-semibold">Talk to sales</a>
+        </div>
+      </div>
+      <p class="mt-3 text-xs text-slate-500">* Minutes beyond plan billed at overage rate. Custom plans available.</p>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section id="industries" class="py-16 border-y border-slate-800">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold">Who it’s for</h2>
+      <div class="grid md:grid-cols-4 gap-6 mt-8">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="font-semibold">Home Services</h3>
+          <p class="mt-2 text-slate-300 text-sm">HVAC, plumbers, electricians, roofers.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="font-semibold">Healthcare*</h3>
+          <p class="mt-2 text-slate-300 text-sm">Clinics & dental. (*no PHI intake by default)</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="font-semibold">Real Estate</h3>
+          <p class="mt-2 text-slate-300 text-sm">Listings, showings, and lead capture.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="font-semibold">Salons & Spas</h3>
+          <p class="mt-2 text-slate-300 text-sm">Bookings and reminders that run themselves.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold">FAQ</h2>
+      <div class="mt-6 space-y-4">
+        <details class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+          <summary class="cursor-pointer font-semibold">How fast can we launch?</summary>
+          <p class="mt-2 text-slate-300">Most clients go live in 3–5 days with basic call flows and calendar connections.</p>
+        </details>
+        <details class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+          <summary class="cursor-pointer font-semibold">Can a human take over?</summary>
+          <p class="mt-2 text-slate-300">Yes — we can transfer to a human line instantly or route based on keywords/hours.</p>
+        </details>
+        <details class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+          <summary class="cursor-pointer font-semibold">What tools does it integrate with?</summary>
+          <p class="mt-2 text-slate-300">Google Calendar, Cal.com, Calendly, Slack/Email, Zapier/Make, CRMs, and more.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16">
+    <div class="max-w-2xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold">Book a free demo</h2>
+      <p class="mt-2 text-slate-300">Tell us about your business and we’ll set up a tailored demo within 24 hours.</p>
+      <form class="mt-8 grid gap-3 text-left" action="https://formspree.io/f/your-id" method="POST">
+        <!-- Replace action with your Formspree / Tally / Cal.com form URL -->
+        <div class="grid md:grid-cols-2 gap-3">
+          <input class="w-full px-4 py-3 rounded-xl bg-slate-900/60 border border-slate-800" type="text" name="name" placeholder="Your name" required />
+          <input class="w-full px-4 py-3 rounded-xl bg-slate-900/60 border border-slate-800" type="email" name="email" placeholder="Email" required />
+        </div>
+        <input class="w-full px-4 py-3 rounded-xl bg-slate-900/60 border border-slate-800" type="tel" name="phone" placeholder="Phone" />
+        <textarea class="w-full px-4 py-3 rounded-xl bg-slate-900/60 border border-slate-800" name="message" rows="4" placeholder="What kind of calls do you get? Any special routing?"></textarea>
+        <button class="mt-2 inline-flex items-center justify-center px-5 py-3 rounded-xl bg-indigo-500 hover:bg-indigo-600 font-semibold shadow" type="submit">Send</button>
+      </form>
+      <p class="mt-3 text-xs text-slate-500">By submitting, you agree to our terms. We recommend disclosing that callers may interact with AI.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-slate-400 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>© <span id="year"></span> FirstCall AI. All rights reserved.</div>
+      <div class="space-x-6">
+        <a href="#" class="hover:text-white">Privacy</a>
+        <a href="#" class="hover:text-white">Terms</a>
+        <a href="mailto:hello@firstcall.ai" class="hover:text-white">hello@firstcall.ai</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+We
